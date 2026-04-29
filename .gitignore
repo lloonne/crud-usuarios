@@ -1,0 +1,30 @@
+# Compilados Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Banco de dados SQLite
+*.db
+*.sqlite
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
