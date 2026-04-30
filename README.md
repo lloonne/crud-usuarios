@@ -93,7 +93,6 @@ src/
 - Spring Boot 3.2
 - Spring Data JPA
 - SQLite
-- Lombok
 - Maven
 
 ---
